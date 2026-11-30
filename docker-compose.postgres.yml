@@ -2,7 +2,7 @@ version: "3.8"
 
 services:
   db:
-    image: postgres:18
+    image: postgres:19
     container_name: comps-postgres
     environment:
       - POSTGRES_USER=comps
